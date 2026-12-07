@@ -1,0 +1,16 @@
+# Compiled class files
+*.class
+out/
+out2/
+out_locked/
+
+# Logs and runtime data
+*.log
+park-data.txt
+corrupted-park.txt
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
